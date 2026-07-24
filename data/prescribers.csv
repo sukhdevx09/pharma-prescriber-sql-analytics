@@ -1,0 +1,301 @@
+prescriber_id,prescriber_name,specialty,region,district
+DOC0001,Dr. Prescriber_0001,Neurology,Central,Central-D2
+DOC0002,Dr. Prescriber_0002,General Medicine,West,West-D3
+DOC0003,Dr. Prescriber_0003,Oncology,South,South-D3
+DOC0004,Dr. Prescriber_0004,Cardiology,East,East-D3
+DOC0005,Dr. Prescriber_0005,Neurology,East,East-D3
+DOC0006,Dr. Prescriber_0006,Neurology,West,West-D2
+DOC0007,Dr. Prescriber_0007,Cardiology,East,East-D3
+DOC0008,Dr. Prescriber_0008,Neurology,North,North-D1
+DOC0009,Dr. Prescriber_0009,Oncology,Central,Central-D3
+DOC0010,Dr. Prescriber_0010,Endocrinology,North,North-D1
+DOC0011,Dr. Prescriber_0011,Neurology,East,East-D3
+DOC0012,Dr. Prescriber_0012,Neurology,Central,Central-D3
+DOC0013,Dr. Prescriber_0013,Endocrinology,South,South-D3
+DOC0014,Dr. Prescriber_0014,Oncology,North,North-D3
+DOC0015,Dr. Prescriber_0015,General Medicine,South,South-D2
+DOC0016,Dr. Prescriber_0016,General Medicine,South,South-D3
+DOC0017,Dr. Prescriber_0017,Cardiology,South,South-D1
+DOC0018,Dr. Prescriber_0018,Endocrinology,Central,Central-D1
+DOC0019,Dr. Prescriber_0019,Oncology,Central,Central-D3
+DOC0020,Dr. Prescriber_0020,Cardiology,West,West-D3
+DOC0021,Dr. Prescriber_0021,Endocrinology,West,West-D3
+DOC0022,Dr. Prescriber_0022,Neurology,South,South-D1
+DOC0023,Dr. Prescriber_0023,Endocrinology,North,North-D2
+DOC0024,Dr. Prescriber_0024,Neurology,East,East-D1
+DOC0025,Dr. Prescriber_0025,General Medicine,South,South-D3
+DOC0026,Dr. Prescriber_0026,Oncology,West,West-D2
+DOC0027,Dr. Prescriber_0027,Endocrinology,West,West-D3
+DOC0028,Dr. Prescriber_0028,General Medicine,East,East-D3
+DOC0029,Dr. Prescriber_0029,Neurology,West,West-D3
+DOC0030,Dr. Prescriber_0030,General Medicine,West,West-D2
+DOC0031,Dr. Prescriber_0031,General Medicine,North,North-D1
+DOC0032,Dr. Prescriber_0032,Oncology,Central,Central-D1
+DOC0033,Dr. Prescriber_0033,General Medicine,West,West-D2
+DOC0034,Dr. Prescriber_0034,General Medicine,East,East-D3
+DOC0035,Dr. Prescriber_0035,Oncology,West,West-D1
+DOC0036,Dr. Prescriber_0036,Cardiology,East,East-D1
+DOC0037,Dr. Prescriber_0037,Neurology,North,North-D3
+DOC0038,Dr. Prescriber_0038,Cardiology,West,West-D2
+DOC0039,Dr. Prescriber_0039,Endocrinology,East,East-D3
+DOC0040,Dr. Prescriber_0040,Cardiology,South,South-D1
+DOC0041,Dr. Prescriber_0041,Endocrinology,North,North-D1
+DOC0042,Dr. Prescriber_0042,Endocrinology,East,East-D1
+DOC0043,Dr. Prescriber_0043,Neurology,Central,Central-D2
+DOC0044,Dr. Prescriber_0044,Neurology,East,East-D2
+DOC0045,Dr. Prescriber_0045,General Medicine,Central,Central-D3
+DOC0046,Dr. Prescriber_0046,Endocrinology,Central,Central-D1
+DOC0047,Dr. Prescriber_0047,General Medicine,South,South-D1
+DOC0048,Dr. Prescriber_0048,Endocrinology,Central,Central-D3
+DOC0049,Dr. Prescriber_0049,Endocrinology,Central,Central-D3
+DOC0050,Dr. Prescriber_0050,Cardiology,West,West-D2
+DOC0051,Dr. Prescriber_0051,Endocrinology,Central,Central-D1
+DOC0052,Dr. Prescriber_0052,Endocrinology,North,North-D1
+DOC0053,Dr. Prescriber_0053,Cardiology,North,North-D1
+DOC0054,Dr. Prescriber_0054,General Medicine,South,South-D3
+DOC0055,Dr. Prescriber_0055,Neurology,West,West-D2
+DOC0056,Dr. Prescriber_0056,General Medicine,Central,Central-D3
+DOC0057,Dr. Prescriber_0057,Oncology,South,South-D3
+DOC0058,Dr. Prescriber_0058,General Medicine,South,South-D3
+DOC0059,Dr. Prescriber_0059,Endocrinology,North,North-D2
+DOC0060,Dr. Prescriber_0060,Endocrinology,East,East-D2
+DOC0061,Dr. Prescriber_0061,Neurology,West,West-D2
+DOC0062,Dr. Prescriber_0062,Neurology,North,North-D1
+DOC0063,Dr. Prescriber_0063,Endocrinology,West,West-D1
+DOC0064,Dr. Prescriber_0064,General Medicine,North,North-D1
+DOC0065,Dr. Prescriber_0065,Endocrinology,Central,Central-D2
+DOC0066,Dr. Prescriber_0066,Cardiology,West,West-D1
+DOC0067,Dr. Prescriber_0067,Oncology,Central,Central-D1
+DOC0068,Dr. Prescriber_0068,Neurology,West,West-D1
+DOC0069,Dr. Prescriber_0069,Neurology,East,East-D1
+DOC0070,Dr. Prescriber_0070,Endocrinology,East,East-D2
+DOC0071,Dr. Prescriber_0071,Endocrinology,North,North-D1
+DOC0072,Dr. Prescriber_0072,Cardiology,East,East-D3
+DOC0073,Dr. Prescriber_0073,Endocrinology,North,North-D2
+DOC0074,Dr. Prescriber_0074,General Medicine,North,North-D1
+DOC0075,Dr. Prescriber_0075,General Medicine,East,East-D3
+DOC0076,Dr. Prescriber_0076,Endocrinology,East,East-D1
+DOC0077,Dr. Prescriber_0077,Neurology,East,East-D1
+DOC0078,Dr. Prescriber_0078,Endocrinology,Central,Central-D3
+DOC0079,Dr. Prescriber_0079,Endocrinology,West,West-D1
+DOC0080,Dr. Prescriber_0080,General Medicine,East,East-D1
+DOC0081,Dr. Prescriber_0081,Cardiology,Central,Central-D3
+DOC0082,Dr. Prescriber_0082,Endocrinology,West,West-D1
+DOC0083,Dr. Prescriber_0083,Cardiology,North,North-D3
+DOC0084,Dr. Prescriber_0084,Neurology,Central,Central-D1
+DOC0085,Dr. Prescriber_0085,Oncology,North,North-D1
+DOC0086,Dr. Prescriber_0086,Cardiology,East,East-D1
+DOC0087,Dr. Prescriber_0087,Oncology,South,South-D2
+DOC0088,Dr. Prescriber_0088,Endocrinology,East,East-D1
+DOC0089,Dr. Prescriber_0089,General Medicine,East,East-D2
+DOC0090,Dr. Prescriber_0090,Neurology,Central,Central-D3
+DOC0091,Dr. Prescriber_0091,Endocrinology,South,South-D1
+DOC0092,Dr. Prescriber_0092,Neurology,East,East-D2
+DOC0093,Dr. Prescriber_0093,Cardiology,Central,Central-D3
+DOC0094,Dr. Prescriber_0094,Cardiology,West,West-D3
+DOC0095,Dr. Prescriber_0095,Cardiology,East,East-D3
+DOC0096,Dr. Prescriber_0096,General Medicine,South,South-D1
+DOC0097,Dr. Prescriber_0097,Neurology,West,West-D1
+DOC0098,Dr. Prescriber_0098,Oncology,Central,Central-D1
+DOC0099,Dr. Prescriber_0099,Oncology,South,South-D1
+DOC0100,Dr. Prescriber_0100,Neurology,West,West-D3
+DOC0101,Dr. Prescriber_0101,Neurology,South,South-D3
+DOC0102,Dr. Prescriber_0102,Cardiology,North,North-D3
+DOC0103,Dr. Prescriber_0103,Oncology,South,South-D1
+DOC0104,Dr. Prescriber_0104,Cardiology,West,West-D3
+DOC0105,Dr. Prescriber_0105,Cardiology,West,West-D2
+DOC0106,Dr. Prescriber_0106,Neurology,South,South-D1
+DOC0107,Dr. Prescriber_0107,General Medicine,East,East-D3
+DOC0108,Dr. Prescriber_0108,General Medicine,South,South-D1
+DOC0109,Dr. Prescriber_0109,General Medicine,North,North-D3
+DOC0110,Dr. Prescriber_0110,Cardiology,North,North-D2
+DOC0111,Dr. Prescriber_0111,General Medicine,West,West-D1
+DOC0112,Dr. Prescriber_0112,Endocrinology,North,North-D1
+DOC0113,Dr. Prescriber_0113,Cardiology,Central,Central-D3
+DOC0114,Dr. Prescriber_0114,Cardiology,North,North-D2
+DOC0115,Dr. Prescriber_0115,Neurology,Central,Central-D3
+DOC0116,Dr. Prescriber_0116,Cardiology,West,West-D2
+DOC0117,Dr. Prescriber_0117,Oncology,East,East-D2
+DOC0118,Dr. Prescriber_0118,Oncology,East,East-D3
+DOC0119,Dr. Prescriber_0119,Oncology,South,South-D3
+DOC0120,Dr. Prescriber_0120,Neurology,North,North-D2
+DOC0121,Dr. Prescriber_0121,Cardiology,Central,Central-D1
+DOC0122,Dr. Prescriber_0122,General Medicine,South,South-D2
+DOC0123,Dr. Prescriber_0123,Oncology,Central,Central-D1
+DOC0124,Dr. Prescriber_0124,Cardiology,West,West-D2
+DOC0125,Dr. Prescriber_0125,Endocrinology,East,East-D1
+DOC0126,Dr. Prescriber_0126,Oncology,South,South-D1
+DOC0127,Dr. Prescriber_0127,Neurology,Central,Central-D3
+DOC0128,Dr. Prescriber_0128,Endocrinology,South,South-D1
+DOC0129,Dr. Prescriber_0129,Oncology,Central,Central-D3
+DOC0130,Dr. Prescriber_0130,General Medicine,West,West-D2
+DOC0131,Dr. Prescriber_0131,Oncology,North,North-D3
+DOC0132,Dr. Prescriber_0132,Neurology,East,East-D3
+DOC0133,Dr. Prescriber_0133,Oncology,East,East-D1
+DOC0134,Dr. Prescriber_0134,Neurology,West,West-D3
+DOC0135,Dr. Prescriber_0135,Cardiology,East,East-D1
+DOC0136,Dr. Prescriber_0136,General Medicine,East,East-D3
+DOC0137,Dr. Prescriber_0137,Neurology,South,South-D3
+DOC0138,Dr. Prescriber_0138,Neurology,Central,Central-D3
+DOC0139,Dr. Prescriber_0139,Oncology,West,West-D2
+DOC0140,Dr. Prescriber_0140,General Medicine,South,South-D2
+DOC0141,Dr. Prescriber_0141,Cardiology,South,South-D2
+DOC0142,Dr. Prescriber_0142,General Medicine,East,East-D3
+DOC0143,Dr. Prescriber_0143,Endocrinology,North,North-D1
+DOC0144,Dr. Prescriber_0144,Oncology,South,South-D2
+DOC0145,Dr. Prescriber_0145,Endocrinology,South,South-D1
+DOC0146,Dr. Prescriber_0146,Cardiology,North,North-D2
+DOC0147,Dr. Prescriber_0147,Cardiology,West,West-D1
+DOC0148,Dr. Prescriber_0148,General Medicine,East,East-D3
+DOC0149,Dr. Prescriber_0149,General Medicine,South,South-D1
+DOC0150,Dr. Prescriber_0150,General Medicine,Central,Central-D1
+DOC0151,Dr. Prescriber_0151,General Medicine,North,North-D2
+DOC0152,Dr. Prescriber_0152,Cardiology,North,North-D1
+DOC0153,Dr. Prescriber_0153,Endocrinology,North,North-D3
+DOC0154,Dr. Prescriber_0154,Neurology,West,West-D2
+DOC0155,Dr. Prescriber_0155,Cardiology,South,South-D1
+DOC0156,Dr. Prescriber_0156,Endocrinology,South,South-D3
+DOC0157,Dr. Prescriber_0157,Cardiology,West,West-D3
+DOC0158,Dr. Prescriber_0158,Endocrinology,West,West-D3
+DOC0159,Dr. Prescriber_0159,General Medicine,East,East-D1
+DOC0160,Dr. Prescriber_0160,Endocrinology,Central,Central-D1
+DOC0161,Dr. Prescriber_0161,Neurology,East,East-D1
+DOC0162,Dr. Prescriber_0162,General Medicine,West,West-D2
+DOC0163,Dr. Prescriber_0163,Cardiology,East,East-D1
+DOC0164,Dr. Prescriber_0164,Cardiology,East,East-D1
+DOC0165,Dr. Prescriber_0165,General Medicine,South,South-D2
+DOC0166,Dr. Prescriber_0166,Neurology,West,West-D1
+DOC0167,Dr. Prescriber_0167,Cardiology,Central,Central-D2
+DOC0168,Dr. Prescriber_0168,Cardiology,North,North-D3
+DOC0169,Dr. Prescriber_0169,General Medicine,West,West-D3
+DOC0170,Dr. Prescriber_0170,Oncology,South,South-D3
+DOC0171,Dr. Prescriber_0171,Cardiology,South,South-D1
+DOC0172,Dr. Prescriber_0172,Oncology,West,West-D1
+DOC0173,Dr. Prescriber_0173,Cardiology,North,North-D2
+DOC0174,Dr. Prescriber_0174,Cardiology,Central,Central-D3
+DOC0175,Dr. Prescriber_0175,Oncology,East,East-D3
+DOC0176,Dr. Prescriber_0176,Oncology,East,East-D2
+DOC0177,Dr. Prescriber_0177,Endocrinology,South,South-D1
+DOC0178,Dr. Prescriber_0178,Cardiology,North,North-D3
+DOC0179,Dr. Prescriber_0179,Endocrinology,North,North-D3
+DOC0180,Dr. Prescriber_0180,General Medicine,South,South-D2
+DOC0181,Dr. Prescriber_0181,Neurology,South,South-D2
+DOC0182,Dr. Prescriber_0182,Endocrinology,South,South-D1
+DOC0183,Dr. Prescriber_0183,Cardiology,North,North-D3
+DOC0184,Dr. Prescriber_0184,Cardiology,Central,Central-D3
+DOC0185,Dr. Prescriber_0185,Neurology,South,South-D2
+DOC0186,Dr. Prescriber_0186,Neurology,North,North-D1
+DOC0187,Dr. Prescriber_0187,Cardiology,South,South-D1
+DOC0188,Dr. Prescriber_0188,Neurology,North,North-D1
+DOC0189,Dr. Prescriber_0189,Neurology,North,North-D2
+DOC0190,Dr. Prescriber_0190,Oncology,East,East-D2
+DOC0191,Dr. Prescriber_0191,Cardiology,Central,Central-D3
+DOC0192,Dr. Prescriber_0192,Endocrinology,Central,Central-D3
+DOC0193,Dr. Prescriber_0193,Neurology,Central,Central-D1
+DOC0194,Dr. Prescriber_0194,General Medicine,West,West-D2
+DOC0195,Dr. Prescriber_0195,Cardiology,Central,Central-D2
+DOC0196,Dr. Prescriber_0196,Cardiology,West,West-D2
+DOC0197,Dr. Prescriber_0197,Neurology,West,West-D3
+DOC0198,Dr. Prescriber_0198,General Medicine,South,South-D3
+DOC0199,Dr. Prescriber_0199,Oncology,South,South-D2
+DOC0200,Dr. Prescriber_0200,Endocrinology,East,East-D3
+DOC0201,Dr. Prescriber_0201,Endocrinology,Central,Central-D1
+DOC0202,Dr. Prescriber_0202,General Medicine,West,West-D1
+DOC0203,Dr. Prescriber_0203,General Medicine,West,West-D2
+DOC0204,Dr. Prescriber_0204,Oncology,North,North-D3
+DOC0205,Dr. Prescriber_0205,Oncology,East,East-D3
+DOC0206,Dr. Prescriber_0206,Oncology,South,South-D2
+DOC0207,Dr. Prescriber_0207,Oncology,North,North-D2
+DOC0208,Dr. Prescriber_0208,General Medicine,East,East-D2
+DOC0209,Dr. Prescriber_0209,Neurology,North,North-D3
+DOC0210,Dr. Prescriber_0210,Neurology,East,East-D1
+DOC0211,Dr. Prescriber_0211,Oncology,South,South-D3
+DOC0212,Dr. Prescriber_0212,General Medicine,South,South-D3
+DOC0213,Dr. Prescriber_0213,Cardiology,West,West-D2
+DOC0214,Dr. Prescriber_0214,Oncology,South,South-D3
+DOC0215,Dr. Prescriber_0215,Endocrinology,West,West-D3
+DOC0216,Dr. Prescriber_0216,Cardiology,Central,Central-D2
+DOC0217,Dr. Prescriber_0217,Oncology,East,East-D2
+DOC0218,Dr. Prescriber_0218,Cardiology,South,South-D2
+DOC0219,Dr. Prescriber_0219,Oncology,East,East-D2
+DOC0220,Dr. Prescriber_0220,Endocrinology,East,East-D2
+DOC0221,Dr. Prescriber_0221,Endocrinology,Central,Central-D1
+DOC0222,Dr. Prescriber_0222,Oncology,North,North-D2
+DOC0223,Dr. Prescriber_0223,Neurology,South,South-D1
+DOC0224,Dr. Prescriber_0224,Cardiology,Central,Central-D1
+DOC0225,Dr. Prescriber_0225,Oncology,Central,Central-D3
+DOC0226,Dr. Prescriber_0226,Cardiology,Central,Central-D3
+DOC0227,Dr. Prescriber_0227,Oncology,Central,Central-D1
+DOC0228,Dr. Prescriber_0228,Endocrinology,South,South-D1
+DOC0229,Dr. Prescriber_0229,Oncology,Central,Central-D3
+DOC0230,Dr. Prescriber_0230,General Medicine,Central,Central-D2
+DOC0231,Dr. Prescriber_0231,General Medicine,West,West-D3
+DOC0232,Dr. Prescriber_0232,Endocrinology,West,West-D1
+DOC0233,Dr. Prescriber_0233,Oncology,North,North-D1
+DOC0234,Dr. Prescriber_0234,General Medicine,East,East-D2
+DOC0235,Dr. Prescriber_0235,General Medicine,East,East-D1
+DOC0236,Dr. Prescriber_0236,Neurology,West,West-D3
+DOC0237,Dr. Prescriber_0237,Cardiology,South,South-D2
+DOC0238,Dr. Prescriber_0238,Endocrinology,Central,Central-D3
+DOC0239,Dr. Prescriber_0239,Oncology,Central,Central-D2
+DOC0240,Dr. Prescriber_0240,Neurology,East,East-D2
+DOC0241,Dr. Prescriber_0241,General Medicine,Central,Central-D1
+DOC0242,Dr. Prescriber_0242,Endocrinology,Central,Central-D3
+DOC0243,Dr. Prescriber_0243,Cardiology,Central,Central-D3
+DOC0244,Dr. Prescriber_0244,Endocrinology,Central,Central-D3
+DOC0245,Dr. Prescriber_0245,Oncology,North,North-D2
+DOC0246,Dr. Prescriber_0246,Oncology,West,West-D1
+DOC0247,Dr. Prescriber_0247,Endocrinology,West,West-D1
+DOC0248,Dr. Prescriber_0248,Endocrinology,East,East-D2
+DOC0249,Dr. Prescriber_0249,Oncology,South,South-D1
+DOC0250,Dr. Prescriber_0250,General Medicine,South,South-D3
+DOC0251,Dr. Prescriber_0251,Cardiology,South,South-D1
+DOC0252,Dr. Prescriber_0252,Cardiology,East,East-D3
+DOC0253,Dr. Prescriber_0253,Oncology,South,South-D1
+DOC0254,Dr. Prescriber_0254,Cardiology,West,West-D1
+DOC0255,Dr. Prescriber_0255,Endocrinology,East,East-D3
+DOC0256,Dr. Prescriber_0256,Cardiology,Central,Central-D1
+DOC0257,Dr. Prescriber_0257,Neurology,East,East-D2
+DOC0258,Dr. Prescriber_0258,Oncology,South,South-D3
+DOC0259,Dr. Prescriber_0259,General Medicine,Central,Central-D1
+DOC0260,Dr. Prescriber_0260,General Medicine,South,South-D1
+DOC0261,Dr. Prescriber_0261,General Medicine,South,South-D2
+DOC0262,Dr. Prescriber_0262,General Medicine,West,West-D3
+DOC0263,Dr. Prescriber_0263,General Medicine,North,North-D2
+DOC0264,Dr. Prescriber_0264,Endocrinology,South,South-D2
+DOC0265,Dr. Prescriber_0265,Cardiology,West,West-D2
+DOC0266,Dr. Prescriber_0266,Cardiology,North,North-D3
+DOC0267,Dr. Prescriber_0267,Oncology,North,North-D1
+DOC0268,Dr. Prescriber_0268,Endocrinology,North,North-D3
+DOC0269,Dr. Prescriber_0269,Cardiology,South,South-D2
+DOC0270,Dr. Prescriber_0270,Endocrinology,South,South-D1
+DOC0271,Dr. Prescriber_0271,Endocrinology,West,West-D2
+DOC0272,Dr. Prescriber_0272,Neurology,West,West-D3
+DOC0273,Dr. Prescriber_0273,Endocrinology,Central,Central-D2
+DOC0274,Dr. Prescriber_0274,Oncology,South,South-D3
+DOC0275,Dr. Prescriber_0275,Endocrinology,North,North-D2
+DOC0276,Dr. Prescriber_0276,General Medicine,South,South-D1
+DOC0277,Dr. Prescriber_0277,Endocrinology,Central,Central-D1
+DOC0278,Dr. Prescriber_0278,Endocrinology,South,South-D2
+DOC0279,Dr. Prescriber_0279,Endocrinology,East,East-D1
+DOC0280,Dr. Prescriber_0280,Neurology,North,North-D2
+DOC0281,Dr. Prescriber_0281,Endocrinology,North,North-D1
+DOC0282,Dr. Prescriber_0282,Endocrinology,West,West-D3
+DOC0283,Dr. Prescriber_0283,Cardiology,North,North-D1
+DOC0284,Dr. Prescriber_0284,General Medicine,South,South-D3
+DOC0285,Dr. Prescriber_0285,Cardiology,East,East-D3
+DOC0286,Dr. Prescriber_0286,General Medicine,East,East-D2
+DOC0287,Dr. Prescriber_0287,Endocrinology,East,East-D1
+DOC0288,Dr. Prescriber_0288,General Medicine,South,South-D2
+DOC0289,Dr. Prescriber_0289,Endocrinology,West,West-D2
+DOC0290,Dr. Prescriber_0290,Oncology,East,East-D1
+DOC0291,Dr. Prescriber_0291,Neurology,West,West-D3
+DOC0292,Dr. Prescriber_0292,Endocrinology,West,West-D1
+DOC0293,Dr. Prescriber_0293,Cardiology,North,North-D1
+DOC0294,Dr. Prescriber_0294,Oncology,North,North-D2
+DOC0295,Dr. Prescriber_0295,Neurology,Central,Central-D1
+DOC0296,Dr. Prescriber_0296,Neurology,North,North-D2
+DOC0297,Dr. Prescriber_0297,Neurology,North,North-D3
+DOC0298,Dr. Prescriber_0298,General Medicine,Central,Central-D3
+DOC0299,Dr. Prescriber_0299,General Medicine,West,West-D1
+DOC0300,Dr. Prescriber_0300,Endocrinology,Central,Central-D1
