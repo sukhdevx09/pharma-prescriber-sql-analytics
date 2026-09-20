@@ -1,0 +1,65 @@
+prescriber_id,name,region,specialty,total_units_12m,mom_pct_change,risk_reason,tier
+DOC0202,"Dr. Prescriber_0202",West,"General Medicine",508,-57,"Volume drop",Bronze
+DOC0198,"Dr. Prescriber_0198",South,"General Medicine",2384,-38,"Volume drop",At-Risk
+DOC0132,"Dr. Prescriber_0132",East,Neurology,4237,-32,"Volume drop",At-Risk
+DOC0112,"Dr. Prescriber_0112",North,Endocrinology,1606,-28,"Volume drop",At-Risk
+DOC0291,"Dr. Prescriber_0291",West,Neurology,122,-14,"Low tier standing",Bronze
+DOC0035,"Dr. Prescriber_0035",West,Oncology,2269,-11,"Low tier standing",At-Risk
+DOC0162,"Dr. Prescriber_0162",West,"General Medicine",2511,-10,"Low tier standing",At-Risk
+DOC0068,"Dr. Prescriber_0068",West,Neurology,3452,-10,"Low tier standing",At-Risk
+DOC0134,"Dr. Prescriber_0134",West,Neurology,1986,-9,"Low tier standing",At-Risk
+DOC0234,"Dr. Prescriber_0234",East,"General Medicine",5141,-9,"Low tier standing",At-Risk
+DOC0214,"Dr. Prescriber_0214",South,Oncology,276,-8,"Low tier standing",Bronze
+DOC0237,"Dr. Prescriber_0237",South,Cardiology,4565,-7,"Low tier standing",At-Risk
+DOC0122,"Dr. Prescriber_0122",South,"General Medicine",2298,-7,"Low tier standing",At-Risk
+DOC0260,"Dr. Prescriber_0260",South,"General Medicine",2138,-7,"Low tier standing",At-Risk
+DOC0088,"Dr. Prescriber_0088",East,Endocrinology,4083,-7,"Low tier standing",At-Risk
+DOC0039,"Dr. Prescriber_0039",East,Endocrinology,2652,-6,"Low tier standing",At-Risk
+DOC0077,"Dr. Prescriber_0077",East,Neurology,3858,-6,"Low tier standing",At-Risk
+DOC0065,"Dr. Prescriber_0065",Central,Endocrinology,2730,-6,"Low tier standing",At-Risk
+DOC0056,"Dr. Prescriber_0056",Central,"General Medicine",1274,-6,"Low tier standing",At-Risk
+DOC0038,"Dr. Prescriber_0038",West,Cardiology,3178,-5,"Low tier standing",At-Risk
+DOC0187,"Dr. Prescriber_0187",South,Cardiology,4413,-5,"Low tier standing",At-Risk
+DOC0034,"Dr. Prescriber_0034",East,"General Medicine",4742,-4,"Low tier standing",At-Risk
+DOC0296,"Dr. Prescriber_0296",North,Neurology,3083,-3,"Low tier standing",At-Risk
+DOC0054,"Dr. Prescriber_0054",South,"General Medicine",1525,-3,"Low tier standing",At-Risk
+DOC0183,"Dr. Prescriber_0183",North,Cardiology,3899,-3,"Low tier standing",At-Risk
+DOC0137,"Dr. Prescriber_0137",South,Neurology,3073,-3,"Low tier standing",At-Risk
+DOC0274,"Dr. Prescriber_0274",South,Oncology,3862,-3,"Low tier standing",At-Risk
+DOC0286,"Dr. Prescriber_0286",East,"General Medicine",5414,-2,"Low tier standing",At-Risk
+DOC0283,"Dr. Prescriber_0283",North,Cardiology,6226,-2,"Low tier standing",At-Risk
+DOC0133,"Dr. Prescriber_0133",East,Oncology,6426,-1,"Low tier standing",At-Risk
+DOC0114,"Dr. Prescriber_0114",North,Cardiology,2266,-1,"Low tier standing",At-Risk
+DOC0148,"Dr. Prescriber_0148",East,"General Medicine",6559,-1,"Low tier standing",At-Risk
+DOC0222,"Dr. Prescriber_0222",North,Oncology,1561,-1,"Low tier standing",At-Risk
+DOC0265,"Dr. Prescriber_0265",West,Cardiology,4953,-1,"Low tier standing",At-Risk
+DOC0221,"Dr. Prescriber_0221",Central,Endocrinology,3383,0,"Low tier standing",At-Risk
+DOC0014,"Dr. Prescriber_0014",North,Oncology,107,0,"Low tier standing",Bronze
+DOC0004,"Dr. Prescriber_0004",East,Cardiology,242,0,"Low tier standing",Bronze
+DOC0145,"Dr. Prescriber_0145",South,Endocrinology,1661,0,"Low tier standing",At-Risk
+DOC0061,"Dr. Prescriber_0061",West,Neurology,297,0,"Low tier standing",Bronze
+DOC0192,"Dr. Prescriber_0192",Central,Endocrinology,2547,0,"Low tier standing",At-Risk
+DOC0168,"Dr. Prescriber_0168",North,Cardiology,175,0,"Low tier standing",Bronze
+DOC0083,"Dr. Prescriber_0083",North,Cardiology,199,0,"Low tier standing",Bronze
+DOC0094,"Dr. Prescriber_0094",West,Cardiology,2789,0,"Low tier standing",At-Risk
+DOC0025,"Dr. Prescriber_0025",South,"General Medicine",157,0,"Low tier standing",Bronze
+DOC0062,"Dr. Prescriber_0062",North,Neurology,2268,1,"Low tier standing",At-Risk
+DOC0228,"Dr. Prescriber_0228",South,Endocrinology,1618,1,"Low tier standing",At-Risk
+DOC0250,"Dr. Prescriber_0250",South,"General Medicine",1815,1,"Low tier standing",At-Risk
+DOC0163,"Dr. Prescriber_0163",East,Cardiology,1534,1,"Low tier standing",At-Risk
+DOC0102,"Dr. Prescriber_0102",North,Cardiology,1155,2,"Low tier standing",At-Risk
+DOC0021,"Dr. Prescriber_0021",West,Endocrinology,1023,2,"Low tier standing",At-Risk
+DOC0008,"Dr. Prescriber_0008",North,Neurology,918,2,"Low tier standing",At-Risk
+DOC0288,"Dr. Prescriber_0288",South,"General Medicine",5535,3,"Low tier standing",At-Risk
+DOC0057,"Dr. Prescriber_0057",South,Oncology,4402,3,"Low tier standing",At-Risk
+DOC0127,"Dr. Prescriber_0127",Central,Neurology,6588,3,"Low tier standing",At-Risk
+DOC0215,"Dr. Prescriber_0215",West,Endocrinology,878,3,"Low tier standing",At-Risk
+DOC0241,"Dr. Prescriber_0241",Central,"General Medicine",1692,3,"Low tier standing",At-Risk
+DOC0138,"Dr. Prescriber_0138",Central,Neurology,2240,3,"Low tier standing",At-Risk
+DOC0243,"Dr. Prescriber_0243",Central,Cardiology,5453,4,"Low tier standing",At-Risk
+DOC0007,"Dr. Prescriber_0007",East,Cardiology,1160,4,"Low tier standing",At-Risk
+DOC0253,"Dr. Prescriber_0253",South,Oncology,3810,4,"Low tier standing",At-Risk
+DOC0111,"Dr. Prescriber_0111",West,"General Medicine",4588,4,"Low tier standing",At-Risk
+DOC0087,"Dr. Prescriber_0087",South,Oncology,1646,4,"Low tier standing",At-Risk
+DOC0107,"Dr. Prescriber_0107",East,"General Medicine",4490,5,"Low tier standing",At-Risk
+DOC0030,"Dr. Prescriber_0030",West,"General Medicine",837,5,"Low tier standing",At-Risk

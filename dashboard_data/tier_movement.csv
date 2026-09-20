@@ -1,0 +1,12 @@
+from_tier,to_tier,num_prescribers
+At-Risk,At-Risk,61
+At-Risk,Platinum,1
+Bronze,Bronze,14
+Bronze,Gold,10
+Gold,At-Risk,54
+Gold,Gold,38
+Gold,Platinum,29
+Platinum,Platinum,39
+Platinum,At-Risk,3
+Silver,Gold,36
+Silver,Silver,15
